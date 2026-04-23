@@ -1,0 +1,2051 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ДЕМ - Денсаулық пен әл-ауқат</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+
+        <!-- App Logo Header -->
+        <div class="logo-header">
+            <i class="fas fa-sparkles"></i>
+            <span class="logo-text">ДЕМ</span>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="tab-nav" id="tabNav">
+            <button class="tab-btn active" data-tab="dam">
+                <i class="fas fa-utensils"></i>
+                <span>ДӘМ</span>
+            </button>
+            <button class="tab-btn" data-tab="dem">
+                <i class="fas fa-wind"></i>
+                <span>ДЕМ</span>
+            </button>
+            <button class="tab-btn" data-tab="kui">
+                <i class="fas fa-heart"></i>
+                <span>КҮЙ</span>
+            </button>
+            <button class="tab-btn" data-tab="kun">
+                <i class="fas fa-sun"></i>
+                <span>КҮН</span>
+            </button>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content" id="mainContent">
+
+            <!-- ========== ДӘМ ТАБЫ ========== -->
+            <div class="tab-content active" id="dam">
+
+                <!-- Пайдалы рецепттер -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon orange"><i class="fas fa-carrot"></i></div>
+                        <h2 class="section-title">Пайдалы рецепттер</h2>
+                    </div>
+                    <p class="section-desc">Денсаулыққа пайдалы әрі дәмді тағамдар</p>
+                    <div class="recipe-list" id="recipeList">
+                        <div class="recipe-card" data-recipe="1">
+                            <div class="recipe-img"><i class="fas fa-bowl-food"></i></div>
+                            <div class="recipe-info">
+                                <h4>Жарма сорпасы</h4>
+                                <p>Жарма, ет, көкөніс • 250 ккал</p>
+                            </div>
+                            <button class="recipe-toggle"><i class="fas fa-chevron-down"></i></button>
+                        </div>
+                        <div class="recipe-detail" id="recipeDetail1">
+                            <h5>Қажетті заттар:</h5>
+                            <ul>
+                                <li>Жарма -- 100г</li>
+                                <li>Қой еті -- 200г</li>
+                                <li>Сәбіз, картоп -- әрқайсысынан 1 дана</li>
+                                <li>Пияз, сарымсақ -- дәміне қарай</li>
+                                <li>Тұз, бұрыш -- дәміне қарай</li>
+                            </ul>
+                            <h5>Дайындау:</h5>
+                            <p>Етті қайнатып, жарманы қосыңыз. 20 минут қайнатқан соң көкөністі салыңыз. Дайын!</p>
+                        </div>
+
+                        <div class="recipe-card" data-recipe="2">
+                            <div class="recipe-img"><i class="fas fa-leaf"></i></div>
+                            <div class="recipe-info">
+                                <h4>Көк салат</h4>
+                                <p>Көк сабақ, қияр, авокадо • 120 ккал</p>
+                            </div>
+                            <button class="recipe-toggle"><i class="fas fa-chevron-down"></i></button>
+                        </div>
+                        <div class="recipe-detail" id="recipeDetail2">
+                            <h5>Қажетті заттар:</h5>
+                            <ul>
+                                <li>Көк сабақ -- 1 байлам</li>
+                                <li>Қияр -- 1 дана</li>
+                                <li>Авокадо -- 1 дана</li>
+                                <li>Зәйтүн майы -- 1 ас қасық</li>
+                                <li>Лимон шырыны -- дәміне қарай</li>
+                            </ul>
+                            <h5>Дайындау:</h5>
+                            <p>Барлығын жуып, тураңыз. Зәйтүн майы мен лимон шырынын қосыңыз. Араластырып дастарқанға ұсыныңыз.</p>
+                        </div>
+
+                        <div class="recipe-card" data-recipe="3">
+                            <div class="recipe-img"><i class="fas fa-fish"></i></div>
+                            <div class="recipe-info">
+                                <h4>Бұлбұл балық</h4>
+                                <p>Балық, күріш, көкөніс • 180 ккал</p>
+                            </div>
+                            <button class="recipe-toggle"><i class="fas fa-chevron-down"></i></button>
+                        </div>
+                        <div class="recipe-detail" id="recipeDetail3">
+                            <h5>Қажетті заттар:</h5>
+                            <ul>
+                                <li>Бұлбұл балық -- 300г</li>
+                                <li>Күріш -- 100г</li>
+                                <li>Брокколи -- 100г</li>
+                                <li>Соус: соя, имбирь, сарымсақ</li>
+                            </ul>
+                            <h5>Дайындау:</h5>
+                            <p>Балықты 15 минут буда пісіріңіз. Күріш пен брокколиді бөлек дайындаңыз. Үстіне соя соусын құйыңыз.</p>
+                        </div>
+
+                        <div class="recipe-card" data-recipe="4">
+                            <div class="recipe-img"><i class="fas fa-egg"></i></div>
+                            <div class="recipe-info">
+                                <h4>Таңғы омлет</h4>
+                                <p>Жұмыртқа, сүт, көк • 200 ккал</p>
+                            </div>
+                            <button class="recipe-toggle"><i class="fas fa-chevron-down"></i></button>
+                        </div>
+                        <div class="recipe-detail" id="recipeDetail4">
+                            <h5>Қажетті заттар:</h5>
+                            <ul>
+                                <li>Жұмыртқа -- 3 дана</li>
+                                <li>Сүт -- 50мл</li>
+                                <li>Помидор, көк бұрыш -- дәміне қарай</li>
+                                <li>Көк шөп -- себіңіз</li>
+                            </ul>
+                            <h5>Дайындау:</h5>
+                            <p>Жұмыртқаны сүтпен араластырыңыз. Помидор мен бұрышты тураңыз. Табада 5 минут қуырыңыз.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Су ішу өлшеуіші -->
+                <div class="section-card water-card">
+                    <div class="water-bg" id="waterBg"></div>
+                    <div class="section-header">
+                        <div class="section-icon blue"><i class="fas fa-tint"></i></div>
+                        <h2 class="section-title">Су ішу өлшеуіші</h2>
+                    </div>
+                    <p class="section-desc">Күнделікті мақсат: 8 стакан (2 литр)</p>
+                    <div class="water-glasses" id="waterGlasses">
+                        <div class="water-glass" data-index="0"><i class="fas fa-glass-whiskey"></i></div>
+                        <div class="water-glass" data-index="1"><i class="fas fa-glass-whiskey"></i></div>
+                        <div class="water-glass" data-index="2"><i class="fas fa-glass-whiskey"></i></div>
+                        <div class="water-glass" data-index="3"><i class="fas fa-glass-whiskey"></i></div>
+                        <div class="water-glass" data-index="4"><i class="fas fa-glass-whiskey"></i></div>
+                        <div class="water-glass" data-index="5"><i class="fas fa-glass-whiskey"></i></div>
+                        <div class="water-glass" data-index="6"><i class="fas fa-glass-whiskey"></i></div>
+                        <div class="water-glass" data-index="7"><i class="fas fa-glass-whiskey"></i></div>
+                    </div>
+                    <div class="water-stats">
+                        <span class="water-count" id="waterCount">0/8 стакан</span>
+                        <span class="water-liters" id="waterLiters">0.0 литр</span>
+                    </div>
+                    <div class="water-progress">
+                        <div class="water-bar"><div class="water-fill" id="waterFill" style="width: 0%"></div></div>
+                    </div>
+                    <p class="water-msg" id="waterMsg">Бастаңыз! Стакан басыңыз</p>
+                    <button class="btn-reset" id="waterReset"><i class="fas fa-redo"></i> Тазарту</button>
+                </div>
+
+            </div>
+
+            <!-- ========== ДЕМ ТАБЫ ========== -->
+            <div class="tab-content" id="dem">
+
+                <!-- BMI өлшегіш -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon purple"><i class="fas fa-weight-scale"></i></div>
+                        <h2 class="section-title">BMI өлшегіш</h2>
+                    </div>
+                    <p class="section-desc">Дене массасы индексін есептеңіз</p>
+                    <div class="bmi-form">
+                        <div class="input-group">
+                            <label>Бойыңыз (см)</label>
+                            <input type="number" id="bmiHeight" placeholder="175" min="1" max="300">
+                        </div>
+                        <div class="input-group">
+                            <label>Салмағыңыз (кг)</label>
+                            <input type="number" id="bmiWeight" placeholder="70" min="1" max="500">
+                        </div>
+                        <button class="btn-calc" id="bmiCalc"><i class="fas fa-calculator"></i> Есептеу</button>
+                    </div>
+                    <div class="bmi-result" id="bmiResult" style="display:none">
+                        <div class="bmi-number" id="bmiNumber">0</div>
+                        <div class="bmi-status" id="bmiStatus">-</div>
+                        <div class="bmi-bar">
+                            <div class="bmi-marker" id="bmiMarker" style="left: 0%"></div>
+                        </div>
+                        <div class="bmi-labels">
+                            <span>Аз</span><span>Қалыпты</span><span>Артық</span><span>Толық</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Қадам өлшегіш -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon green"><i class="fas fa-person-walking"></i></div>
+                        <h2 class="section-title">Қадам өлшегіш</h2>
+                    </div>
+                    <p class="section-desc">Бүгінгі қадамдарыңызды енгізіңіз</p>
+                    <div class="steps-display">
+                        <div class="steps-circle">
+                            <svg viewBox="0 0 120 120">
+                                <circle class="steps-bg" cx="60" cy="60" r="50"/>
+                                <circle class="steps-progress" id="stepsCircle" cx="60" cy="60" r="50" stroke-dasharray="314" stroke-dashoffset="314"/>
+                            </svg>
+                            <div class="steps-text">
+                                <span class="steps-num" id="stepsNum">0</span>
+                                <span class="steps-label">қадам</span>
+                            </div>
+                        </div>
+                        <div class="steps-goal">Мақсат: 10,000</div>
+                    </div>
+                    <div class="steps-input-group">
+                        <input type="number" id="stepsInput" placeholder="Қадам санын енгізіңіз" min="0">
+                        <button class="btn-add" id="stepsAdd"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <button class="btn-reset" id="stepsReset"><i class="fas fa-redo"></i> Тазарту</button>
+                </div>
+
+                <!-- ЖК жаттығу заттары -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon teal"><i class="fas fa-dumbbell"></i></div>
+                        <h2 class="section-title">ЖК жаттығу заттары</h2>
+                    </div>
+                    <p class="section-desc">Жеке көмекшідегі жаттығу құралдары және оларды қолдану</p>
+                    <div class="equipment-list">
+                        <div class="equip-card">
+                            <div class="equip-icon"><i class="fas fa-dumbbell"></i></div>
+                            <div class="equip-info">
+                                <h4>Гантельдер</h4>
+                                <p>Бұлшықетті нығайту үшін қолданылады. Бастаушылар 2-5 кг-дан бастасын.</p>
+                            </div>
+                        </div>
+                        <div class="equip-card">
+                            <div class="equip-icon"><i class="fas fa-circle"></i></div>
+                            <div class="equip-info">
+                                <h4>Фитбол</h4>
+                                <p>Кор жаттығулары, тепе-теңдік. 65см диаметр стандартты.</p>
+                            </div>
+                        </div>
+                        <div class="equip-card">
+                            <div class="equip-icon"><i class="fas fa-minus"></i></div>
+                            <div class="equip-info">
+                                <h4>Көтеру резинкалары</h4>
+                                <p>Созылу жаттығулары. Әртүрлі қарсылық деңгейлері бар.</p>
+                            </div>
+                        </div>
+                        <div class="equip-card">
+                            <div class="equip-icon"><i class="fas fa-mat"></i></div>
+                            <div class="equip-info">
+                                <h4>Йога кілемі</h4>
+                                <p>Жаттығу және медитация үшін. Жұмсақ, тұтқыр беті бар.</p>
+                            </div>
+                        </div>
+                        <div class="equip-card">
+                            <div class="equip-icon"><i class="fas fa-stopwatch"></i></div>
+                            <div class="equip-info">
+                                <h4>Секундомер/таймер</h4>
+                                <p>Жаттығулар арасында демалыс уақытын бақылау үшін.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Workout бейнелері -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon red"><i class="fas fa-fire"></i></div>
+                        <h2 class="section-title">Workout жаттығулары</h2>
+                    </div>
+                    <p class="section-desc">YouTube жаттығу бейнелері</p>
+                    <div class="workout-list">
+                        <a href="https://www.youtube.com/watch?v=7GkMHPe_OXw" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>20 Min Full Body Workout</h4>
+                                <p>Бастаушыларға • Құралсыз</p>
+                                <span class="workout-tag">Beginner</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=rfUSBVFDTnY" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>20-Minute Dumbbell Workout</h4>
+                                <p>Гантельдермен • Толық</p>
+                                <span class="workout-tag">Strength</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=n_YW24F5HGc" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>The ONLY Workout You Need</h4>
+                                <p>3 рет/апта • Күш</p>
+                                <span class="workout-tag">Advanced</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=ELklhMe1w2M" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>Full Week Gym Workouts</h4>
+                                <p>Апта бойы жоспар • Машиналар</p>
+                                <span class="workout-tag">Gym</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ========== КҮЙ ТАБЫ ========== -->
+            <div class="tab-content" id="kui">
+
+                <!-- Психологиялық тест -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon pink"><i class="fas fa-brain"></i></div>
+                        <h2 class="section-title">Психологиялық тест</h2>
+                    </div>
+                    <p class="section-desc">Өзіңізді тану үшін қысқа тесттен өтіңіз</p>
+                    <div class="quiz-box" id="quizBox">
+                        <div class="quiz-question" id="quizQuestion">
+                            <h4>1/5. Сіз өзіңізді энергиялы сезінесіз бе?</h4>
+                            <div class="quiz-options">
+                                <button class="quiz-opt" data-score="3">Иә, әрқашан</button>
+                                <button class="quiz-opt" data-score="2">Көбінесе</button>
+                                <button class="quiz-opt" data-score="1">Сиректеу</button>
+                                <button class="quiz-opt" data-score="0">Жоқ, шаршап жүрмін</button>
+                            </div>
+                        </div>
+                        <div class="quiz-result" id="quizResult" style="display:none">
+                            <h4 id="quizResultTitle">Нәтиже</h4>
+                            <p id="quizResultText"></p>
+                            <button class="btn-calc" id="quizRetry"><i class="fas fa-redo"></i> Қайта бастау</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Көңіл-күй бақылау -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon yellow"><i class="fas fa-face-smile"></i></div>
+                        <h2 class="section-title">Көңіл-күй бақылау</h2>
+                    </div>
+                    <p class="section-desc">Бүгінгі көңіл-күйіңізді таңдаңыз</p>
+                    <div class="mood-selector">
+                        <button class="mood-btn" data-mood="happy"><span>😊</span><label>Қуанышты</label></button>
+                        <button class="mood-btn" data-mood="calm"><span>😌</span><label>Тыныш</label></button>
+                        <button class="mood-btn" data-mood="sad"><span>😔</span><label>Көңілсіз</label></button>
+                        <button class="mood-btn" data-mood="tired"><span>😴</span><label>Шаршап</label></button>
+                        <button class="mood-btn" data-mood="angry"><span>😤</span><label>Ашулы</label></button>
+                        <button class="mood-btn" data-mood="anxious"><span>😰</span><label>Мазасыз</label></button>
+                    </div>
+                    <div class="mood-history">
+                        <h4>Бүгінгі таңда:</h4>
+                        <div class="mood-today" id="moodToday">Таңдалмаған</div>
+                    </div>
+                </div>
+
+                <!-- Йога -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon lavender"><i class="fas fa-spa"></i></div>
+                        <h2 class="section-title">Йога</h2>
+                    </div>
+                    <p class="section-desc">Йога жаттығулары мен бейнелері</p>
+                    <div class="yoga-poses">
+                        <div class="yoga-card">
+                            <h4>🧘‍♂️ Тағында отыру (Падмасана)</h4>
+                            <p>Тегіс жерде отырып, аяқтарыңызды крест етіп қойыңыз. Тік отырыңыз, қолдарыңызды тізеңізге қойыңыз. 5 минут отырыңыз.</p>
+                        </div>
+                        <div class="yoga-card">
+                            <h4>🐕 Төмен қарайтын ит (Адхо Мукха)</h4>
+                            <p>Аяқ алысыңызда қол қойып, арқаңызды тік көтеріңіз. 30 секунд ұстаңыз. 3 рет қайталаңыз.</p>
+                        </div>
+                        <div class="yoga-card">
+                            <h4>🌳 Ағас позасы (Врикшасана)</h4>
+                            <p>Бір аяқты бүгіңіз, табаны екінші аяқтың санында тұрсын. Қолдарыңызды үйіске қойыңыз. 20 секундтан әр жаққа.</p>
+                        </div>
+                        <div class="yoga-card">
+                            <h4>🦁 Көтерілу (Урдхва Мукха)</h4>
+                            <p>Жатып, қолдарыңызбен денеңізді көтеріңіз. Беліңізді созыңыз. 20 секунд ұстаңыз.</p>
+                        </div>
+                    </div>
+                    <h4 style="margin: 16px 0 12px; color: var(--text-primary);">Йога бейнелері:</h4>
+                    <div class="workout-list">
+                        <a href="https://www.youtube.com/watch?v=EvMTrP8eRvM" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>15 Min Gentle Yoga</h4>
+                                <p>Бастаушылар • Созылу</p>
+                                <span class="workout-tag">Relax</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=8e-xsVYFCVA" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>15-Minute Yoga Flow</h4>
+                                <p>Энергия • Тыныштық</p>
+                                <span class="workout-tag">Flow</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Медитация -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon indigo"><i class="fas fa-om"></i></div>
+                        <h2 class="section-title">Медитация</h2>
+                    </div>
+                    <p class="section-desc">Ойды тазартып, ішкі тыныштыққа жетіңіз</p>
+                    <div class="meditation-timer" id="meditationTimer">
+                        <div class="timer-display">
+                            <span class="timer-time" id="meditTime">10:00</span>
+                            <span class="timer-label">минут</span>
+                        </div>
+                        <div class="timer-controls">
+                            <button class="timer-btn" data-time="5">5 мин</button>
+                            <button class="timer-btn active" data-time="10">10 мин</button>
+                            <button class="timer-btn" data-time="15">15 мин</button>
+                            <button class="timer-btn" data-time="20">20 мин</button>
+                        </div>
+                        <div class="timer-actions">
+                            <button class="btn-play" id="meditPlay"><i class="fas fa-play"></i> Бастау</button>
+                            <button class="btn-stop" id="meditStop" style="display:none"><i class="fas fa-stop"></i> Тоқтату</button>
+                        </div>
+                    </div>
+                    <h4 style="margin: 20px 0 12px; color: var(--text-primary);">Медитация бейнелері:</h4>
+                    <div class="workout-list">
+                        <a href="https://www.youtube.com/watch?v=YBOrsAAAqMA" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>10 Min Guided Meditation</h4>
+                                <p>Тыныс алу • Бастаушылар</p>
+                                <span class="workout-tag">Breath</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=RUIi4c09HE0" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>10 Min Meditation Session</h4>
+                                <p>Ұйқы алды • Релаксация</p>
+                                <span class="workout-tag">Sleep</span>
+                            </div>
+                        </a>
+                        <a href="https://www.youtube.com/watch?v=FGO8IWiusJo" target="_blank" class="workout-card">
+                            <div class="workout-thumb"><i class="fab fa-youtube"></i></div>
+                            <div class="workout-info">
+                                <h4>Guided Morning Meditation</h4>
+                                <p>Таңертең • Энергия</p>
+                                <span class="workout-tag">Morning</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ========== КҮН ТАБЫ ========== -->
+            <div class="tab-content" id="kun">
+
+                <!-- Ұйқы режімі -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon darkblue"><i class="fas fa-moon"></i></div>
+                        <h2 class="section-title">Ұйқы режімі</h2>
+                    </div>
+                    <p class="section-desc">Түнгі ұйқыңызды бақылаңыз</p>
+                    <div class="sleep-form">
+                        <div class="sleep-row">
+                            <div class="input-group">
+                                <label>Ұйқы уақыты</label>
+                                <input type="time" id="sleepTime" value="23:00">
+                            </div>
+                            <div class="input-group">
+                                <label>Ояну уақыты</label>
+                                <input type="time" id="wakeTime" value="07:00">
+                            </div>
+                        </div>
+                        <button class="btn-calc" id="sleepCalc"><i class="fas fa-calculator"></i> Есептеу</button>
+                    </div>
+                    <div class="sleep-result-box" id="sleepResult" style="display:none">
+                        <div class="sleep-hours" id="sleepHours">0 сағат</div>
+                        <div class="sleep-quality" id="sleepQuality">-</div>
+                        <div class="sleep-bar"><div class="sleep-progress" id="sleepProgress" style="width: 0%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Күнделікті жоспар -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon teal"><i class="fas fa-list-check"></i></div>
+                        <h2 class="section-title">Күнделікті жоспар</h2>
+                    </div>
+                    <p class="section-desc">Бүгінгі міндеттеріңізді қойып, орындаңыз</p>
+                    <div class="todo-add">
+                        <input type="text" id="todoInput" placeholder="Жаңа міндет қосу...">
+                        <input type="time" id="todoTime" value="09:00">
+                        <button class="btn-add" id="todoAdd"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="todo-list" id="todoList">
+                        <div class="todo-item" data-id="1">
+                            <div class="todo-check"></div>
+                            <span class="todo-time">07:00</span>
+                            <span class="todo-text">Таңғы жаттығу</span>
+                            <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                        </div>
+                        <div class="todo-item" data-id="2">
+                            <div class="todo-check"></div>
+                            <span class="todo-time">08:00</span>
+                            <span class="todo-text">Таңғы ас ішу</span>
+                            <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                        </div>
+                        <div class="todo-item" data-id="3">
+                            <div class="todo-check"></div>
+                            <span class="todo-time">12:00</span>
+                            <span class="todo-text">Медитация</span>
+                            <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Айлық жоспар -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon violet"><i class="fas fa-calendar-days"></i></div>
+                        <h2 class="section-title">Айлық жоспар</h2>
+                    </div>
+                    <p class="section-desc">Айлық мақсаттарыңызды қадағалаңыз</p>
+                    <div class="month-input">
+                        <input type="text" id="monthInput" placeholder="Айлық мақсат енгізіңіз...">
+                        <button class="btn-add" id="monthAdd"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="month-list" id="monthList">
+                        <div class="month-goal">
+                            <div class="month-check"></div>
+                            <span>Күніне 10,000 қадам жүру</span>
+                            <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                        </div>
+                        <div class="month-goal">
+                            <div class="month-check"></div>
+                            <span>Әр күні су ішу (2 литр)</span>
+                            <button class="todo-delete"><i class="fas fa-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Әдет қалыптастыру -->
+                <div class="section-card">
+                    <div class="section-header">
+                        <div class="section-icon coral"><i class="fas fa-fire"></i></div>
+                        <h2 class="section-title">Әдет қалыптастыру</h2>
+                    </div>
+                    <p class="section-desc">21 күн ішінде пайдалы әдетке айналдырыңыз</p>
+                    <div class="habit-input">
+                        <input type="text" id="habitInput" placeholder="Жаңа әдет енгізіңіз...">
+                        <button class="btn-add" id="habitAdd"><i class="fas fa-plus"></i></button>
+                    </div>
+                    <div class="habit-list" id="habitList">
+                        <div class="habit-track" data-habit="1">
+                            <div class="habit-header">
+                                <span class="habit-name">Таңертең сегіз стакан су ішу</span>
+                                <span class="habit-streak">🔥 0 күн</span>
+                            </div>
+                            <div class="habit-days">
+                                <div class="h-day" data-day="1">1</div>
+                                <div class="h-day" data-day="2">2</div>
+                                <div class="h-day" data-day="3">3</div>
+                                <div class="h-day" data-day="4">4</div>
+                                <div class="h-day" data-day="5">5</div>
+                                <div class="h-day" data-day="6">6</div>
+                                <div class="h-day" data-day="7">7</div>
+                                <div class="h-day" data-day="8">8</div>
+                                <div class="h-day" data-day="9">9</div>
+                                <div class="h-day" data-day="10">10</div>
+                                <div class="h-day" data-day="11">11</div>
+                                <div class="h-day" data-day="12">12</div>
+                                <div class="h-day" data-day="13">13</div>
+                                <div class="h-day" data-day="14">14</div>
+                                <div class="h-day" data-day="15">15</div>
+                                <div class="h-day" data-day="16">16</div>
+                                <div class="h-day" data-day="17">17</div>
+                                <div class="h-day" data-day="18">18</div>
+                                <div class="h-day" data-day="19">19</div>
+                                <div class="h-day" data-day="20">20</div>
+                                <div class="h-day" data-day="21">21</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="app-footer">
+            <div class="footer-content">
+                <span class="footer-logo">ДЕМ</span>
+                <p>Денсаулық пен әл-ауқат қосымшасы</p>
+                <div class="footer-contact">
+                    <i class="fas fa-phone"></i>
+                    <span>Байланыс: 87474964713</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Nav -->
+        <div class="bottom-nav">
+            <button class="bottom-btn active" data-tab="dam">
+                <i class="fas fa-utensils"></i>
+                <span>ДӘМ</span>
+            </button>
+            <button class="bottom-btn" data-tab="dem">
+                <i class="fas fa-wind"></i>
+                <span>ДЕМ</span>
+            </button>
+            <button class="bottom-btn" data-tab="kui">
+                <i class="fas fa-heart"></i>
+                <span>КҮЙ</span>
+            </button>
+            <button class="bottom-btn" data-tab="kun">
+                <i class="fas fa-sun"></i>
+                <span>КҮН</span>
+            </button>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+<style>/* ============================================
+   ДЕМ - Денсаулық пен әл-ауқат
+   Glassmorphism Mobile UI
+   ============================================ */
+
+:root {
+    --bg: #eef2f7;
+    --glass: rgba(255,255,255,0.72);
+    --glass-border: rgba(255,255,255,0.5);
+    --shadow: 0 8px 32px rgba(31,38,135,0.1);
+    --shadow-neo: 6px 6px 12px rgba(0,0,0,0.08), -6px -6px 12px rgba(255,255,255,0.9);
+    --shadow-neo-inset: inset 4px 4px 8px rgba(0,0,0,0.06), inset -4px -4px 8px rgba(255,255,255,0.9);
+
+    --orange: #FF8C42;
+    --blue: #4ECDC4;
+    --purple: #9B59B6;
+    --green: #2ECC71;
+    --teal: #1ABC9C;
+    --red: #E74C3C;
+    --pink: #E91E63;
+    --yellow: #F9C74F;
+    --lavender: #B39DDB;
+    --indigo: #5C6BC0;
+    --darkblue: #34495E;
+    --violet: #8E44AD;
+    --coral: #FF6B6B;
+
+    --text: #2D3436;
+    --text-light: #636E72;
+    --radius: 20px;
+    --radius-sm: 14px;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+html { scroll-behavior:smooth; }
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+/* App Container */
+.app-container {
+    max-width: 430px;
+    margin: 0 auto;
+    min-height: 100vh;
+    position: relative;
+    padding-bottom: 90px;
+}
+
+/* Logo Header */
+.logo-header {
+    text-align: center;
+    padding: 20px 0 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.logo-header i {
+    font-size: 24px;
+    color: #FF8C42;
+}
+.logo-text {
+    font-size: 28px;
+    font-weight: 900;
+    background: linear-gradient(135deg, #FF8C42, #9B59B6, #4ECDC4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: 3px;
+}
+
+/* Tab Navigation */
+.tab-nav {
+    display: flex;
+    gap: 10px;
+    padding: 10px 16px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+.tab-nav::-webkit-scrollbar { display: none; }
+
+.tab-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: var(--radius);
+    border: none;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: var(--shadow-neo);
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.tab-btn i { font-size: 16px; }
+.tab-btn.active {
+    background: linear-gradient(135deg, var(--purple), #8E44AD);
+    color: white;
+    box-shadow: 0 6px 20px rgba(155,89,176,0.4);
+    transform: translateY(-2px);
+}
+.tab-btn:active { transform: scale(0.95); }
+
+/* Main Content */
+.main-content { padding: 8px 16px 20px; }
+
+/* Tab Content */
+.tab-content { display: none; animation: fadeIn 0.35s ease; }
+.tab-content.active { display: block; }
+@keyframes fadeIn {
+    from { opacity:0; transform: translateY(12px); }
+    to { opacity:1; transform: translateY(0); }
+}
+
+/* Section Card */
+.section-card {
+    background: var(--glass);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: var(--radius);
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow-neo);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+.section-card:hover {
+    box-shadow: 8px 8px 16px rgba(0,0,0,0.1), -8px -8px 16px rgba(255,255,255,0.95);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 10px;
+}
+.section-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    flex-shrink: 0;
+}
+.section-icon.orange { background: linear-gradient(135deg, #FF8C42, #FFA726); }
+.section-icon.blue { background: linear-gradient(135deg, #4ECDC4, #26C6DA); }
+.section-icon.purple { background: linear-gradient(135deg, #9B59B6, #8E44AD); }
+.section-icon.green { background: linear-gradient(135deg, #2ECC71, #43A047); }
+.section-icon.teal { background: linear-gradient(135deg, #1ABC9C, #009688); }
+.section-icon.red { background: linear-gradient(135deg, #E74C3C, #D32F2F); }
+.section-icon.pink { background: linear-gradient(135deg, #E91E63, #C2185B); }
+.section-icon.yellow { background: linear-gradient(135deg, #F9C74F, #FFA726); }
+.section-icon.lavender { background: linear-gradient(135deg, #B39DDB, #9575CD); }
+.section-icon.indigo { background: linear-gradient(135deg, #5C6BC0, #3949AB); }
+.section-icon.darkblue { background: linear-gradient(135deg, #34495E, #2C3E50); }
+.section-icon.violet { background: linear-gradient(135deg, #8E44AD, #7D3C98); }
+.section-icon.coral { background: linear-gradient(135deg, #FF6B6B, #E74C3C); }
+
+.section-title { font-size: 20px; font-weight: 800; }
+.section-desc { font-size: 13px; color: var(--text-light); margin-bottom: 18px; line-height: 1.6; }
+
+/* Inputs */
+.input-group { margin-bottom: 14px; }
+.input-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid transparent;
+    border-radius: var(--radius-sm);
+    background: rgba(255,255,255,0.8);
+    font-size: 15px;
+    font-family: inherit;
+    color: var(--text);
+    box-shadow: var(--shadow-neo-inset);
+    outline: none;
+    transition: all 0.3s ease;
+}
+.input-group input:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 4px rgba(155,89,176,0.1);
+}
+
+/* Buttons */
+.btn-calc {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(135deg, var(--purple), #8E44AD);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(155,89,176,0.3);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.btn-calc:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(155,89,176,0.4); }
+.btn-calc:active { transform: scale(0.97); }
+
+.btn-add {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(135deg, var(--green), #43A047);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(46,204,113,0.3);
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+.btn-add:hover { transform: scale(1.05); }
+.btn-add:active { transform: scale(0.95); }
+
+.btn-reset {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: rgba(0,0,0,0.04);
+    color: var(--text-light);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.btn-reset:hover { background: rgba(0,0,0,0.08); }
+.btn-reset i { margin-right: 6px; }
+
+.btn-play {
+    flex: 1;
+    padding: 16px;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(135deg, var(--green), #43A047);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(46,204,113,0.3);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.btn-play:hover { transform: translateY(-2px); }
+.btn-stop {
+    flex: 1;
+    padding: 16px;
+    border: none;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(135deg, var(--red), #C0392B);
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(231,76,60,0.3);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* ========== ДӘМ: Рецепттер ========== */
+.recipe-list { display: flex; flex-direction: column; gap: 12px; }
+.recipe-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.6);
+    border-radius: var(--radius-sm);
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.04), -3px -3px 6px rgba(255,255,255,0.8);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.recipe-card:hover { transform: translateX(4px); }
+.recipe-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #FFE0B2, #FFCC80);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #E65100;
+    flex-shrink: 0;
+}
+.recipe-info { flex: 1; }
+.recipe-info h4 { font-size: 15px; font-weight: 700; margin-bottom: 3px; }
+.recipe-info p { font-size: 12px; color: var(--text-light); }
+.recipe-toggle {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0,0,0,0.04);
+    color: var(--text-light);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+.recipe-toggle.open { transform: rotate(180deg); }
+
+.recipe-detail {
+    display: none;
+    padding: 16px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+    margin-top: -6px;
+    margin-bottom: 6px;
+    font-size: 13px;
+    line-height: 1.8;
+    animation: slideDown 0.3s ease;
+}
+.recipe-detail.open { display: block; }
+@keyframes slideDown {
+    from { opacity: 0; max-height: 0; }
+    to { opacity: 1; max-height: 500px; }
+}
+.recipe-detail h5 { font-size: 14px; font-weight: 700; margin: 12px 0 6px; color: var(--orange); }
+.recipe-detail h5:first-child { margin-top: 0; }
+.recipe-detail ul { list-style: none; padding-left: 0; }
+.recipe-detail ul li { padding: 3px 0; padding-left: 16px; position: relative; }
+.recipe-detail ul li::before { content: "•"; position: absolute; left: 0; color: var(--orange); font-weight: bold; }
+
+/* ========== ДӘМ: Су ішу ========== */
+.water-card { position: relative; overflow: hidden; }
+.water-bg {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+.water-drop {
+    position: absolute;
+    background: linear-gradient(180deg, rgba(78,205,196,0.25), rgba(78,205,196,0.05));
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    animation: waterFall linear infinite;
+}
+@keyframes waterFall {
+    0% { transform: rotate(-45deg) translateY(-20px); opacity: 0; }
+    15% { opacity: 1; }
+    85% { opacity: 1; }
+    100% { transform: rotate(-45deg) translateY(450px); opacity: 0; }
+}
+.water-card > *:not(.water-bg) { position: relative; z-index: 1; }
+
+.water-glasses {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.water-glass {
+    aspect-ratio: 1;
+    border-radius: var(--radius-sm);
+    background: rgba(255,255,255,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #B0BEC5;
+    cursor: pointer;
+    box-shadow: var(--shadow-neo);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+.water-glass:hover { transform: scale(1.08); }
+.water-glass.filled {
+    background: linear-gradient(135deg, #4ECDC4, #26C6DA);
+    color: white;
+    box-shadow: 0 6px 20px rgba(78,205,196,0.4);
+    border-color: rgba(255,255,255,0.4);
+    animation: waterPulse 2s ease infinite;
+}
+@keyframes waterPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+
+.water-stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.water-count { font-size: 18px; font-weight: 800; color: #4ECDC4; }
+.water-liters { font-size: 14px; color: var(--text-light); font-weight: 600; }
+.water-progress { margin-bottom: 12px; }
+.water-bar {
+    height: 10px;
+    background: rgba(0,0,0,0.05);
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: var(--shadow-neo-inset);
+}
+.water-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4ECDC4, #26C6DA);
+    border-radius: 50px;
+    transition: width 0.6s ease;
+    box-shadow: 0 0 12px rgba(78,205,196,0.4);
+}
+.water-msg { text-align: center; font-size: 13px; color: var(--text-light); font-weight: 500; margin-bottom: 10px; }
+
+/* ========== ДЕМ: BMI ========== */
+.bmi-form { margin-bottom: 18px; }
+.sleep-row, .bmi-form .input-group:last-child { margin-bottom: 0; }
+
+.bmi-result {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+}
+.bmi-number { font-size: 48px; font-weight: 900; color: var(--purple); }
+.bmi-status { font-size: 16px; font-weight: 700; margin: 8px 0; }
+.bmi-bar {
+    height: 14px;
+    background: linear-gradient(90deg, #3498DB, #2ECC71, #F9C74F, #E74C3C);
+    border-radius: 50px;
+    position: relative;
+    margin: 14px 0 8px;
+}
+.bmi-marker {
+    position: absolute;
+    top: -5px;
+    width: 24px;
+    height: 24px;
+    background: white;
+    border: 3px solid var(--purple);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: left 0.6s ease;
+}
+.bmi-labels { display: flex; justify-content: space-between; font-size: 11px; color: var(--text-light); font-weight: 600; }
+
+/* ========== ДЕМ: Қадам өлшегіш ========== */
+.steps-display { display: flex; flex-direction: column; align-items: center; margin-bottom: 20px; }
+.steps-circle { position: relative; width: 180px; height: 180px; margin-bottom: 12px; }
+.steps-circle svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.steps-bg { fill: none; stroke: rgba(0,0,0,0.05); stroke-width: 10; }
+.steps-progress {
+    fill: none;
+    stroke: url(#gradGreen);
+    stroke-width: 10;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.8s ease;
+}
+.steps-text {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+.steps-num { display: block; font-size: 36px; font-weight: 900; color: var(--green); }
+.steps-label { font-size: 13px; color: var(--text-light); font-weight: 600; }
+.steps-goal { font-size: 14px; color: var(--text-light); font-weight: 600; }
+.steps-input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.steps-input-group input { flex: 1; margin-bottom: 0; }
+
+/* ========== ДЕМ: ЖК Жаттығу заттары ========== */
+.equipment-list { display: flex; flex-direction: column; gap: 12px; }
+.equip-card {
+    display: flex;
+    gap: 14px;
+    padding: 16px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.04), -3px -3px 6px rgba(255,255,255,0.8);
+}
+.equip-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #1ABC9C, #16A085);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: white;
+    flex-shrink: 0;
+}
+.equip-info h4 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+.equip-info p { font-size: 13px; color: var(--text-light); line-height: 1.5; }
+
+/* ========== Workout ========== */
+.workout-list { display: flex; flex-direction: column; gap: 12px; }
+.workout-card {
+    display: flex;
+    gap: 14px;
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.6);
+    border-radius: var(--radius-sm);
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.04), -3px -3px 6px rgba(255,255,255,0.8);
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+.workout-card:hover { transform: translateX(4px); box-shadow: 5px 5px 10px rgba(0,0,0,0.08), -5px -5px 10px rgba(255,255,255,0.9); }
+.workout-thumb {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #FF0000, #CC0000);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: white;
+    flex-shrink: 0;
+}
+.workout-info { flex: 1; }
+.workout-info h4 { font-size: 15px; font-weight: 700; margin-bottom: 3px; }
+.workout-info p { font-size: 12px; color: var(--text-light); margin-bottom: 6px; }
+.workout-tag {
+    display: inline-block;
+    padding: 3px 10px;
+    background: linear-gradient(135deg, var(--purple), #8E44AD);
+    color: white;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* ========== КҮЙ: Тест ========== */
+.quiz-box { margin-top: 8px; }
+.quiz-question h4 { font-size: 16px; font-weight: 700; margin-bottom: 14px; color: var(--text); }
+.quiz-options { display: flex; flex-direction: column; gap: 10px; }
+.quiz-opt {
+    padding: 14px 16px;
+    border: 2px solid rgba(0,0,0,0.06);
+    border-radius: var(--radius-sm);
+    background: rgba(255,255,255,0.6);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+    font-family: inherit;
+}
+.quiz-opt:hover { border-color: var(--pink); background: rgba(233,30,99,0.05); }
+.quiz-opt:active { transform: scale(0.98); }
+.quiz-result { text-align: center; padding: 20px; }
+.quiz-result h4 { font-size: 20px; font-weight: 800; margin-bottom: 10px; color: var(--purple); }
+.quiz-result p { font-size: 14px; color: var(--text-light); margin-bottom: 16px; line-height: 1.6; }
+
+/* ========== КҮЙ: Көңіл-күй ========== */
+.mood-selector {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.mood-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 16px 8px;
+    border: 2px solid transparent;
+    border-radius: var(--radius-sm);
+    background: rgba(255,255,255,0.6);
+    box-shadow: 4px 4px 8px rgba(0,0,0,0.04), -4px -4px 8px rgba(255,255,255,0.8);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+.mood-btn span { font-size: 32px; }
+.mood-btn label { font-size: 12px; font-weight: 600; color: var(--text); }
+.mood-btn:hover { transform: translateY(-3px); }
+.mood-btn.selected {
+    border-color: var(--yellow);
+    background: rgba(249,199,79,0.1);
+    box-shadow: 0 6px 20px rgba(249,199,79,0.3);
+}
+.mood-history h4 { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
+.mood-today {
+    padding: 12px 16px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-light);
+}
+
+/* ========== КҮЙ: Йога ========== */
+.yoga-poses { display: flex; flex-direction: column; gap: 12px; }
+.yoga-card {
+    padding: 16px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.03), -3px -3px 6px rgba(255,255,255,0.8);
+}
+.yoga-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+.yoga-card p { font-size: 13px; color: var(--text-light); line-height: 1.6; }
+
+/* ========== КҮЙ: Медитация ========== */
+.meditation-timer { text-align: center; }
+.timer-display { margin-bottom: 20px; }
+.timer-time { display: block; font-size: 56px; font-weight: 900; color: var(--indigo); font-variant-numeric: tabular-nums; }
+.timer-label { font-size: 14px; color: var(--text-light); font-weight: 600; }
+.timer-controls { display: flex; gap: 8px; justify-content: center; margin-bottom: 20px; }
+.timer-btn {
+    padding: 10px 16px;
+    border: 2px solid rgba(0,0,0,0.06);
+    border-radius: var(--radius-sm);
+    background: rgba(255,255,255,0.6);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+.timer-btn.active {
+    background: linear-gradient(135deg, var(--indigo), #3949AB);
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(92,107,192,0.3);
+}
+.timer-btn:hover:not(.active) { border-color: var(--indigo); }
+.timer-actions { display: flex; gap: 12px; }
+
+/* ========== КҮН: Ұйқы ========== */
+.sleep-form { margin-bottom: 18px; }
+.sleep-row { display: flex; gap: 12px; }
+.sleep-row .input-group { flex: 1; }
+
+.sleep-result-box {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+}
+.sleep-hours { font-size: 36px; font-weight: 900; color: var(--darkblue); }
+.sleep-quality { font-size: 15px; font-weight: 700; margin: 8px 0 14px; }
+.sleep-quality.good { color: var(--green); }
+.sleep-quality.ok { color: var(--yellow); }
+.sleep-quality.bad { color: var(--red); }
+.sleep-bar {
+    height: 12px;
+    background: rgba(0,0,0,0.05);
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: var(--shadow-neo-inset);
+}
+.sleep-progress {
+    height: 100%;
+    background: linear-gradient(90deg, #34495E, #5C6BC0);
+    border-radius: 50px;
+    transition: width 0.8s ease;
+}
+
+/* ========== КҮН: Todo ========== */
+.todo-add {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+.todo-add input[type="text"] { flex: 1; }
+.todo-add input[type="time"] { width: 90px; }
+.todo-list { display: flex; flex-direction: column; gap: 8px; }
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+    transition: all 0.3s ease;
+}
+.todo-check {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid rgba(0,0,0,0.15);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: transparent;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+.todo-check:hover { border-color: var(--green); }
+.todo-check.checked {
+    background: linear-gradient(135deg, var(--green), #43A047);
+    border-color: transparent;
+    color: white;
+}
+.todo-time { font-size: 13px; font-weight: 700; color: var(--teal); min-width: 44px; }
+.todo-text { flex: 1; font-size: 14px; font-weight: 500; }
+.todo-text.done { text-decoration: line-through; color: var(--text-light); }
+.todo-delete {
+    width: 28px; height: 28px;
+    border: none; border-radius: 50%;
+    background: rgba(0,0,0,0.04);
+    color: var(--text-light);
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px;
+    transition: all 0.2s ease;
+}
+.todo-delete:hover { background: rgba(231,76,60,0.1); color: var(--red); }
+
+/* ========== КҮН: Айлық ========== */
+.month-input {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+.month-input input { flex: 1; margin-bottom: 0; }
+.month-list { display: flex; flex-direction: column; gap: 8px; }
+.month-goal {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: rgba(255,255,255,0.5);
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 500;
+}
+.month-check {
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    border: 2px solid rgba(0,0,0,0.15);
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; color: transparent;
+    transition: all 0.3s ease; flex-shrink: 0;
+}
+.month-check:hover { border-color: var(--violet); }
+.month-check.checked {
+    background: linear-gradient(135deg, var(--violet), #7D3C98);
+    border-color: transparent; color: white;
+}
+.month-goal span { flex: 1; }
+
+/* ========== КҮН: Әдет ========== */
+.habit-input {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+.habit-input input { flex: 1; margin-bottom: 0; }
+.habit-list { display: flex; flex-direction: column; gap: 18px; }
+.habit-track { padding: 16px; background: rgba(255,255,255,0.4); border-radius: var(--radius-sm); }
+.habit-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.habit-header .habit-name { font-size: 14px; font-weight: 700; }
+.habit-streak { font-size: 13px; font-weight: 700; color: var(--coral); }
+.habit-days { display: flex; flex-wrap: wrap; gap: 6px; }
+.h-day {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 700;
+    background: rgba(0,0,0,0.04);
+    color: var(--text-light);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 2px 2px 4px rgba(0,0,0,0.04), -2px -2px 4px rgba(255,255,255,0.8);
+}
+.h-day:hover { transform: scale(1.1); }
+.h-day.done {
+    background: linear-gradient(135deg, var(--coral), #E74C3C);
+    color: white;
+    box-shadow: 0 3px 10px rgba(255,107,107,0.4);
+}
+
+/* Footer */
+.app-footer {
+    background: linear-gradient(135deg, #2D3436, #1a1a2e);
+    padding: 32px 20px 100px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+.footer-logo { font-size: 24px; font-weight: 900; letter-spacing: 4px; margin-bottom: 8px; }
+.footer-content p { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 16px; }
+.footer-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Bottom Nav */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 430px;
+    display: flex;
+    justify-content: space-around;
+    padding: 8px 0 16px;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-top: 1px solid rgba(0,0,0,0.05);
+    z-index: 100;
+}
+.bottom-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 6px 14px;
+    font-family: inherit;
+}
+.bottom-btn i { font-size: 20px; transition: all 0.3s ease; }
+.bottom-btn.active { color: var(--purple); }
+.bottom-btn.active i { transform: translateY(-3px); filter: drop-shadow(0 4px 8px rgba(155,89,176,0.4)); }
+.bottom-btn:active { transform: scale(0.9); }
+
+/* SVG Gradients */
+svg defs { display: none; }
+
+/* Responsive */
+@media (max-width: 430px) {
+    .app-container { max-width: 100%; }
+    .bottom-nav { max-width: 100%; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.1); border-radius: 50px; }
+::selection { background: rgba(155,89,176,0.2); }
+</style><script>/**
+ * ДЕМ - Денсаулық пен әл-ауқат
+ * Барлық интерактивті функциялар
+ */
+
+document.addEventListener('DOMContentLoaded', function() {
+
+    // ======== ТАБ НАВИГАЦИЯСЫ ========
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const bottomBtns = document.querySelectorAll('.bottom-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    function switchTab(tabId) {
+        // Tab батырмаларын жаңарту
+        tabBtns.forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.tab === tabId);
+        });
+        // Төменгі навигацияны жаңарту
+        bottomBtns.forEach(btn => {
+            btn.classList.toggle('active', btn.dataset.tab === tabId);
+        });
+        // Контентті көрсету/жасыру
+        tabContents.forEach(content => {
+            content.classList.toggle('active', content.id === tabId);
+        });
+        // Белсенді табты ортаға скроллдау
+        const activeTabBtn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+        if (activeTabBtn) activeTabBtn.scrollIntoView({ behavior: 'smooth', inline: 'center' });
+    }
+
+    tabBtns.forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+    bottomBtns.forEach(btn => btn.addEventListener('click', () => switchTab(btn.dataset.tab)));
+
+    // ======== ДӘМ: РЕЦЕПТТЕР (ашу/жабу) ========
+    document.querySelectorAll('.recipe-card').forEach(card => {
+        card.addEventListener('click', function(e) {
+            if (e.target.closest('.recipe-toggle')) return;
+            const recipeId = this.dataset.recipe;
+            const detail = document.getElementById(`recipeDetail${recipeId}`);
+            const toggle = this.querySelector('.recipe-toggle');
+            if (detail) {
+                detail.classList.toggle('open');
+                toggle.classList.toggle('open');
+                toggle.querySelector('i').className = detail.classList.contains('open') ? 'fas fa-chevron-up' : 'fas fa-chevron-down';
+            }
+        });
+    });
+
+    // ======== ДӘМ: СУ ІШУ ӨЛШЕУІШІ ========
+    let waterCount = 0;
+    const waterGlasses = document.querySelectorAll('.water-glass');
+    const waterCountEl = document.getElementById('waterCount');
+    const waterLitersEl = document.getElementById('waterLiters');
+    const waterFillEl = document.getElementById('waterFill');
+    const waterMsgEl = document.getElementById('waterMsg');
+
+    function updateWater() {
+        waterGlasses.forEach((glass, i) => {
+            glass.classList.toggle('filled', i < waterCount);
+        });
+        waterCountEl.textContent = `${waterCount}/8 стакан`;
+        waterLitersEl.textContent = `${(waterCount * 0.25).toFixed(2)} литр`;
+        waterFillEl.style.width = `${(waterCount / 8) * 100}%`;
+        const messages = [
+            'Бастаңыз! Стакан басыңыз',
+            'Жақсы бастау! Жалғастырыңыз',
+            'Сусындап жатырсыз!',
+            'Жарты жол!',
+            'Өте жақсы!',
+            'Тамаша!',
+            'Жақсы барасыз!',
+            'Керемет! Тек 1 қалды!',
+            'Құттықтаймыз! Мақсатқа жеттіңіз!'
+        ];
+        waterMsgEl.textContent = messages[Math.min(waterCount, 8)];
+    }
+
+    waterGlasses.forEach((glass, index) => {
+        glass.addEventListener('click', () => {
+            waterCount = index + 1;
+            updateWater();
+            glass.style.transform = 'scale(0.85)';
+            setTimeout(() => glass.style.transform = '', 150);
+        });
+    });
+
+    document.getElementById('waterReset')?.addEventListener('click', () => {
+        waterCount = 0;
+        updateWater();
+    });
+
+    // Су тамшылары анимациясы
+    const waterBg = document.getElementById('waterBg');
+    if (waterBg) {
+        for (let i = 0; i < 10; i++) {
+            const drop = document.createElement('div');
+            drop.className = 'water-drop';
+            drop.style.cssText = `
+                left: ${Math.random() * 100}%;
+                width: ${12 + Math.random() * 14}px;
+                height: ${12 + Math.random() * 14}px;
+                animation-duration: ${2.5 + Math.random() * 3}s;
+                animation-delay: ${Math.random() * 4}s;
+            `;
+            waterBg.appendChild(drop);
+        }
+    }
+
+    // ======== ДЕМ: BMI ЕСЕПТЕУІШІ ========
+    const bmiCalc = document.getElementById('bmiCalc');
+    const bmiResult = document.getElementById('bmiResult');
+
+    bmiCalc?.addEventListener('click', () => {
+        const heightCm = parseFloat(document.getElementById('bmiHeight').value);
+        const weightKg = parseFloat(document.getElementById('bmiWeight').value);
+
+        if (!heightCm || !weightKg || heightCm <= 0 || weightKg <= 0) {
+            alert('Бой және салмақ дұрыс енгізіңіз!');
+            return;
+        }
+
+        const heightM = heightCm / 100;
+        const bmi = weightKg / (heightM * heightM);
+        const bmiRounded = bmi.toFixed(1);
+
+        let status, color, percent;
+        if (bmi < 18.5) { status = 'Аз салмақ'; color = '#3498DB'; percent = 10; }
+        else if (bmi < 25) { status = 'Қалыпты'; color = '#2ECC71'; percent = 40; }
+        else if (bmi < 30) { status = 'Артық салмақ'; color = '#F9C74F'; percent = 65; }
+        else { status = 'Толықтық'; color = '#E74C3C'; percent = 90; }
+
+        document.getElementById('bmiNumber').textContent = bmiRounded;
+        document.getElementById('bmiNumber').style.color = color;
+        document.getElementById('bmiStatus').textContent = status;
+        document.getElementById('bmiStatus').style.color = color;
+        document.getElementById('bmiMarker').style.left = `${percent}%`;
+        document.getElementById('bmiMarker').style.borderColor = color;
+        bmiResult.style.display = 'block';
+    });
+
+    // ======== ДЕМ: ҚАДАМ ӨЛШЕГІШ ========
+    let totalSteps = 0;
+    const stepsNumEl = document.getElementById('stepsNum');
+    const stepsCircle = document.getElementById('stepsCircle');
+
+    function updateStepsDisplay() {
+        stepsNumEl.textContent = totalSteps.toLocaleString();
+        const progress = Math.min(totalSteps / 10000, 1);
+        const circumference = 314;
+        stepsCircle.style.strokeDashoffset = circumference - (progress * circumference);
+    }
+
+    document.getElementById('stepsAdd')?.addEventListener('click', () => {
+        const input = document.getElementById('stepsInput');
+        const steps = parseInt(input.value);
+        if (steps && steps > 0) {
+            totalSteps += steps;
+            updateStepsDisplay();
+            input.value = '';
+        }
+    });
+
+    document.getElementById('stepsReset')?.addEventListener('click', () => {
+        totalSteps = 0;
+        updateStepsDisplay();
+    });
+
+    // ======== КҮЙ: ПСИХОЛОГИЯЛЫҚ ТЕСТ ========
+    const quizQuestions = [
+        { q: 'Сіз өзіңізді энергиялы сезінесіз бе?', opts: [
+            { t: 'Иә, әрқашан', s: 3 }, { t: 'Көбінесе', s: 2 }, { t: 'Сиректеу', s: 1 }, { t: 'Жоқ, шаршап жүрмін', s: 0 }
+        ]},
+        { q: 'Сіз стрессті қалай басқарасыз?', opts: [
+            { t: 'Оңай басқарамын', s: 3 }, { t: 'Көбінесе жақсы', s: 2 }, { t: 'Қиынға соғады', s: 1 }, { t: 'Баса алмаймын', s: 0 }
+        ]},
+        { q: 'Ұйқыңыз қалай?', opts: [
+            { t: 'Тамаша, 7-8 сағат', s: 3 }, { t: 'Жақсы', s: 2 }, { t: 'Үзілісті', s: 1 }, { t: 'Нашар', s: 0 }
+        ]},
+        { q: 'Әлеуметтік байланыстарыңыз?', opts: [
+            { t: 'Күшті', s: 3 }, { t: 'Қалыпты', s: 2 }, { t: 'Шектеулі', s: 1 }, { t: 'Жоқ', s: 0 }
+        ]},
+        { q: 'Өзіңізге деген көзқарасыңыз?', opts: [
+            { t: 'Жақсы көремін', s: 3 }, { t: 'Жақсы', s: 2 }, { t: 'Орташа', s: 1 }, { t: 'Ұнамайды', s: 0 }
+        ]}
+    ];
+
+    let currentQ = 0;
+    let quizScore = 0;
+    const quizQuestionEl = document.getElementById('quizQuestion');
+    const quizResultEl = document.getElementById('quizResult');
+
+    function showQuestion() {
+        const q = quizQuestions[currentQ];
+        let html = `<h4>${currentQ + 1}/5. ${q.q}</h4><div class="quiz-options">`;
+        q.opts.forEach((opt, i) => {
+            html += `<button class="quiz-opt" data-score="${opt.s}" data-i="${i}">${opt.t}</button>`;
+        });
+        html += '</div>';
+        quizQuestionEl.innerHTML = html;
+
+        quizQuestionEl.querySelectorAll('.quiz-opt').forEach(btn => {
+            btn.addEventListener('click', () => {
+                quizScore += parseInt(btn.dataset.score);
+                currentQ++;
+                if (currentQ < quizQuestions.length) {
+                    showQuestion();
+                } else {
+                    showQuizResult();
+                }
+            });
+        });
+    }
+
+    function showQuizResult() {
+        quizQuestionEl.style.display = 'none';
+        quizResultEl.style.display = 'block';
+        const maxScore = quizQuestions.length * 3;
+        const percent = (quizScore / maxScore) * 100;
+
+        let title, text;
+        if (percent >= 80) {
+            title = '🌟 Керемет!';
+            text = 'Психологиялық денсаулығыңыз өте жақсы деңгейде. Өзіңізді жақсы сезінесіз және стрессті тиімді басқарасыз.';
+        } else if (percent >= 60) {
+            title = '✨ Жақсы';
+            text = 'Жалпы алғанда жақсы, бірақ кейбір салаларды жақсартуға болады. Күнделікті медитация мен жаттығулар пайдалы болады.';
+        } else if (percent >= 40) {
+            title = '⚡ Орташа';
+            text = 'Сізге сәл қамқорлық қажет. Стрессті басқару техникаларын үйреніңіз, достарыңызбен көп уақыт өткізіңіз.';
+        } else {
+            title = '💚 Маңызды';
+            text = 'Сізге қолдау қажет болуы мүмкін. Профессионал психологпен сөйлесу немесе жақындарыңызға айту пайдалы болады.';
+        }
+        document.getElementById('quizResultTitle').textContent = title;
+        document.getElementById('quizResultText').textContent = `${quizScore}/${maxScore} ұпай. ${text}`;
+    }
+
+    document.getElementById('quizRetry')?.addEventListener('click', () => {
+        currentQ = 0;
+        quizScore = 0;
+        quizQuestionEl.style.display = 'block';
+        quizResultEl.style.display = 'none';
+        showQuestion();
+    });
+
+    showQuestion();
+
+    // ======== КҮЙ: КӨҢІЛ-КҮЙ БАҚЫЛАУ ========
+    const moodBtns = document.querySelectorAll('.mood-btn');
+    const moodToday = document.getElementById('moodToday');
+
+    moodBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            moodBtns.forEach(b => b.classList.remove('selected'));
+            btn.classList.add('selected');
+            const emoji = btn.querySelector('span').textContent;
+            const label = btn.querySelector('label').textContent;
+            const now = new Date();
+            const time = `${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}`;
+            moodToday.textContent = `${emoji} ${label} — ${time}`;
+            moodToday.style.color = 'var(--text)';
+        });
+    });
+
+    // ======== КҮЙ: МЕДИТАЦИЯ ТАЙМЕРІ ========
+    let meditTimeLeft = 600;
+    let meditInterval = null;
+    let meditRunning = false;
+
+    const meditTimeEl = document.getElementById('meditTime');
+    const meditPlayBtn = document.getElementById('meditPlay');
+    const meditStopBtn = document.getElementById('meditStop');
+    const timerBtns = document.querySelectorAll('.timer-btn');
+
+    function formatTime(sec) {
+        const m = Math.floor(sec / 60);
+        const s = sec % 60;
+        return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    }
+
+    timerBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            if (meditRunning) return;
+            timerBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            meditTimeLeft = parseInt(btn.dataset.time) * 60;
+            meditTimeEl.textContent = formatTime(meditTimeLeft);
+        });
+    });
+
+    meditPlayBtn?.addEventListener('click', () => {
+        if (meditRunning) return;
+        meditRunning = true;
+        meditPlayBtn.style.display = 'none';
+        meditStopBtn.style.display = 'flex';
+        meditInterval = setInterval(() => {
+            meditTimeLeft--;
+            meditTimeEl.textContent = formatTime(meditTimeLeft);
+            if (meditTimeLeft <= 0) {
+                clearInterval(meditInterval);
+                meditRunning = false;
+                meditPlayBtn.style.display = 'flex';
+                meditStopBtn.style.display = 'none';
+                alert('Медитация аяқталды! 🙏');
+                const activeBtn = document.querySelector('.timer-btn.active');
+                meditTimeLeft = parseInt(activeBtn?.dataset.time || 10) * 60;
+                meditTimeEl.textContent = formatTime(meditTimeLeft);
+            }
+        }, 1000);
+    });
+
+    meditStopBtn?.addEventListener('click', () => {
+        clearInterval(meditInterval);
+        meditRunning = false;
+        meditPlayBtn.style.display = 'flex';
+        meditStopBtn.style.display = 'none';
+    });
+
+    // ======== КҮН: ҰЙҚЫ РЕЖІМІ ========
+    document.getElementById('sleepCalc')?.addEventListener('click', () => {
+        const sleepTime = document.getElementById('sleepTime').value;
+        const wakeTime = document.getElementById('wakeTime').value;
+        if (!sleepTime || !wakeTime) return;
+
+        const sleep = new Date(`2000-01-01T${sleepTime}`);
+        let wake = new Date(`2000-01-01T${wakeTime}`);
+        if (wake < sleep) wake.setDate(wake.getDate() + 1);
+
+        const diffMs = wake - sleep;
+        const hours = diffMs / (1000 * 60 * 60);
+        const rounded = hours.toFixed(1);
+
+        document.getElementById('sleepHours').textContent = `${rounded} сағат`;
+        const qualityEl = document.getElementById('sleepQuality');
+        const progressEl = document.getElementById('sleepProgress');
+
+        let quality, percent;
+        if (hours >= 7 && hours <= 9) {
+            quality = '✓ Өте жақсы!'; qualityEl.className = 'sleep-quality good'; percent = 100;
+        } else if (hours >= 6) {
+            quality = '~ Қалыпты'; qualityEl.className = 'sleep-quality ok'; percent = 75;
+        } else {
+            quality = '⚠ Жеткіліксіз'; qualityEl.className = 'sleep-quality bad'; percent = 50;
+        }
+        qualityEl.textContent = quality;
+        progressEl.style.width = `${percent}%`;
+        document.getElementById('sleepResult').style.display = 'block';
+    });
+
+    // ======== КҮН: КҮНДЕЛІКТІ ЖОСПАР (TODO) ========
+    let todoId = 4;
+    const todoList = document.getElementById('todoList');
+
+    function createTodoItem(text, time, id) {
+        const div = document.createElement('div');
+        div.className = 'todo-item';
+        div.dataset.id = id;
+        div.innerHTML = `
+            <div class="todo-check"></div>
+            <span class="todo-time">${time}</span>
+            <span class="todo-text">${text}</span>
+            <button class="todo-delete"><i class="fas fa-trash"></i></button>
+        `;
+
+        const check = div.querySelector('.todo-check');
+        check.addEventListener('click', () => {
+            check.classList.toggle('checked');
+            check.innerHTML = check.classList.contains('checked') ? '<i class="fas fa-check"></i>' : '';
+            div.querySelector('.todo-text').classList.toggle('done', check.classList.contains('checked'));
+        });
+
+        div.querySelector('.todo-delete').addEventListener('click', () => div.remove());
+        return div;
+    }
+
+    // Бастапқы todo элементтеріне оқиға қосу
+    document.querySelectorAll('.todo-item').forEach(item => {
+        const check = item.querySelector('.todo-check');
+        check.addEventListener('click', () => {
+            check.classList.toggle('checked');
+            check.innerHTML = check.classList.contains('checked') ? '<i class="fas fa-check"></i>' : '';
+            item.querySelector('.todo-text').classList.toggle('done', check.classList.contains('checked'));
+        });
+        item.querySelector('.todo-delete').addEventListener('click', () => item.remove());
+    });
+
+    document.getElementById('todoAdd')?.addEventListener('click', () => {
+        const input = document.getElementById('todoInput');
+        const time = document.getElementById('todoTime');
+        if (input.value.trim()) {
+            todoList.appendChild(createTodoItem(input.value.trim(), time.value, todoId++));
+            input.value = '';
+        }
+    });
+
+    // ======== КҮН: АЙЛЫҚ ЖОСПАР ========
+    const monthList = document.getElementById('monthList');
+
+    function createMonthGoal(text) {
+        const div = document.createElement('div');
+        div.className = 'month-goal';
+        div.innerHTML = `
+            <div class="month-check"></div>
+            <span>${text}</span>
+            <button class="todo-delete"><i class="fas fa-trash"></i></button>
+        `;
+        const check = div.querySelector('.month-check');
+        check.addEventListener('click', () => {
+            check.classList.toggle('checked');
+            check.innerHTML = check.classList.contains('checked') ? '<i class="fas fa-check"></i>' : '';
+        });
+        div.querySelector('.todo-delete').addEventListener('click', () => div.remove());
+        return div;
+    }
+
+    document.querySelectorAll('.month-goal').forEach(goal => {
+        const check = goal.querySelector('.month-check');
+        check.addEventListener('click', () => {
+            check.classList.toggle('checked');
+            check.innerHTML = check.classList.contains('checked') ? '<i class="fas fa-check"></i>' : '';
+        });
+        goal.querySelector('.todo-delete').addEventListener('click', () => goal.remove());
+    });
+
+    document.getElementById('monthAdd')?.addEventListener('click', () => {
+        const input = document.getElementById('monthInput');
+        if (input.value.trim()) {
+            monthList.appendChild(createMonthGoal(input.value.trim()));
+            input.value = '';
+        }
+    });
+
+    // ======== КҮН: ӘДЕТ ҚАЛЫПТАСТЫРУ ========
+    let habitId = 2;
+    const habitList = document.getElementById('habitList');
+
+    function createHabitTracker(name, id) {
+        const div = document.createElement('div');
+        div.className = 'habit-track';
+        div.dataset.habit = id;
+        let daysHtml = '';
+        for (let i = 1; i <= 21; i++) {
+            daysHtml += `<div class="h-day" data-day="${i}">${i}</div>`;
+        }
+        div.innerHTML = `
+            <div class="habit-header">
+                <span class="habit-name">${name}</span>
+                <span class="habit-streak">🔥 0 күн</span>
+            </div>
+            <div class="habit-days">${daysHtml}</div>
+        `;
+
+        let doneCount = 0;
+        div.querySelectorAll('.h-day').forEach(day => {
+            day.addEventListener('click', () => {
+                day.classList.toggle('done');
+                doneCount = div.querySelectorAll('.h-day.done').length;
+                div.querySelector('.habit-streak').textContent = `🔥 ${doneCount} күн`;
+                day.style.transform = 'scale(0.9)';
+                setTimeout(() => day.style.transform = '', 150);
+            });
+        });
+        return div;
+    }
+
+    // Бастапқы әдетке оқиғалар
+    document.querySelectorAll('.habit-track').forEach(track => {
+        let doneCount = 0;
+        track.querySelectorAll('.h-day').forEach(day => {
+            day.addEventListener('click', () => {
+                day.classList.toggle('done');
+                doneCount = track.querySelectorAll('.h-day.done').length;
+                track.querySelector('.habit-streak').textContent = `🔥 ${doneCount} күн`;
+                day.style.transform = 'scale(0.9)';
+                setTimeout(() => day.style.transform = '', 150);
+            });
+        });
+    });
+
+    document.getElementById('habitAdd')?.addEventListener('click', () => {
+        const input = document.getElementById('habitInput');
+        if (input.value.trim()) {
+            habitList.appendChild(createHabitTracker(input.value.trim(), habitId++));
+            input.value = '';
+        }
+    });
+
+    // ======== SVG ГРАДИЕНТ (қадам өлшегіш үшін) ========
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const defs = document.createElementNS(svgNS, 'defs');
+    const grad = document.createElementNS(svgNS, 'linearGradient');
+    grad.setAttribute('id', 'gradGreen');
+    grad.setAttribute('x1', '0%');
+    grad.setAttribute('y1', '0%');
+    grad.setAttribute('x2', '100%');
+    grad.setAttribute('y2', '0%');
+    const stop1 = document.createElementNS(svgNS, 'stop');
+    stop1.setAttribute('offset', '0%');
+    stop1.setAttribute('stop-color', '#2ECC71');
+    const stop2 = document.createElementNS(svgNS, 'stop');
+    stop2.setAttribute('offset', '100%');
+    stop2.setAttribute('stop-color', '#43A047');
+    grad.appendChild(stop1);
+    grad.appendChild(stop2);
+    defs.appendChild(grad);
+    document.querySelector('.steps-circle svg')?.prepend(defs);
+
+    // ======== КАРТОЧКАЛАР КӨРСЕТУ АНИМАЦИЯСЫ ========
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.section-card').forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(16px)';
+        card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+        observer.observe(card);
+    });
+
+    console.log('🌟 ДЕМ қосымшасы іске қосылды!');
+});
+
+</script>
